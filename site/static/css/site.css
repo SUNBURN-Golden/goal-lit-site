@@ -156,7 +156,7 @@ ul.clean{padding-left:1.2em}ul.clean li{margin:.3em 0}
 .lead-img{display:block}
 .lead-img img{display:block;width:100%;aspect-ratio:3/2;max-height:56vw;object-fit:cover}
 .lead-story h1{font-size:30px;line-height:1.25;letter-spacing:-.02em;margin:20px 0 12px}
-.lead-story h1 a{color:var(--text);text-decoration:none}
+.lead-story h1 a{display:flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none}
 .lead-story h1 a:hover{text-decoration:underline}
 .lead-subtitle{font-size:var(--fs-4);font-weight:500;line-height:1.5;margin:0}
 .lead-story .card-summary{font-size:var(--fs-4);line-height:1.8;color:var(--text-muted);margin:20px 0 12px}
@@ -171,7 +171,7 @@ ul.clean{padding-left:1.2em}ul.clean li{margin:.3em 0}
 .srow .thumb{display:none}
 .srow .thumb img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
 .srow h3{font-size:var(--fs-4);line-height:1.4;margin:0 0 var(--s-1)}
-.srow h3 a{display:inline;color:var(--text);text-decoration:none}
+.srow h3 a{display:flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none}
 .srow h3 a:hover{text-decoration:underline}
 .srow h3 a:after{content:"";position:absolute;inset:0}
 .srow .ssum{font-size:15px;line-height:1.6;color:var(--text-muted);margin:4px 0 8px}
