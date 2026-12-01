@@ -1362,5 +1362,33 @@
       "First publication date",
       "Edition-level textual differences"
     ]
+  },
+  "c-cfdfc7ea90": {
+    "title": "시간의 감촉",
+    "kind": "Novel",
+    "author_en": "은희경",
+    "platform_en": "",
+    "summary": "A novel by 은희경.",
+    "facts": [
+      [
+        "작품 종류",
+        "소설",
+        3,
+        "https://www.donga.com/news/People/article/all/20261118/135042565/2",
+        "www.donga.com"
+      ],
+      [
+        "작품 종류",
+        "소설",
+        3,
+        "https://www.segye.com/newsView/20261117515787",
+        "www.segye.com"
+      ]
+    ],
+    "unverified": [
+      "First publication date",
+      "Publisher / platform",
+      "Edition-level textual differences"
+    ]
   }
 }
